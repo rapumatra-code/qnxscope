@@ -2,8 +2,9 @@
 
 Status 9 Des 21:29 WIB: repo publik `rapumatra-code/qnxscope` terverifikasi
 (private=false, isi mutakhir), tes lokal 7/7 lolos, 3 screenshot terminal dari
-output asli sudah di-push ke `screenshots/` di repo. Yang tersisa hanya:
-video <3 menit publik di YouTube (upload = langkah Rama) + submit Devpost.
+output asli sudah di-push ke `screenshots/` di repo. Video demo SUDAH dirender Muse 9 Des 23:31 WIB: `qnxscope-demo.mp4`
+(63 detik, 1280x720, caption teks layar, screenshot terminal asli) di folder
+proyek lokal — Rama tinggal upload publik ke YouTube + submit Devpost.
 
 ## Naskah video (±2 menit, narasi EN; boleh AI voice + disclosure, atau teks layar saja)
 1. (0:00) "QNX images fail in ways host compilers never warn about: debug shells
