@@ -1,13 +1,19 @@
-# Langkah Rama — QNX Global (deadline 16 Des 2026 02:00 WIB, target 14 Des)
+# Langkah Rama — QNX Global (deadline 16 Des 2026 02:00 WIB, target submit 14 Des)
 
-1. Daftar Devpost (gratis, sekali untuk semua hackathon Devpost) →
-   https://qnx.devpost.com → Join Hackathon. (Devpost juga dipakai Codegeist/Twilio/DraftLab.)
-2. Buat repo publik GitHub `qnxscope`, push isi folder ini (Muse bisa push
-   kalau token mencakup repo baru).
-3. Rekam video <3 menit: terminal `python3 -m qnxscope examples/demo-ifs`
-   (skor 27, 13 temuan) → `python3 -m qnxscope examples/clean-ifs` (100/100)
-   → `python3 -m unittest discover -s tests`. Upload publik ke YouTube.
-   Muse bisa bantu render video dari output terminal kalau mau.
-4. Submit di Devpost: paste dari SUBMISSION.md, kategori
-   **Developer Tooling & Host Tools**, link repo + video + URL TUTORIAL.md
-   di field codelab (bonus US$3,500).
+Sudah beres (Muse): Devpost Raknight sudah Join QNX Global; repo publik
+https://github.com/rapumatra-code/qnxscope ter-push (kode, README, LICENSE,
+TUTORIAL.md, 3 screenshot); tes 7/7 hijau; video demo 63 detik sudah
+dirender (`qnxscope-demo.mp4`, parent meneruskan file-nya ke Rama).
+
+Sisa langkah Rama (±10 menit, satu-satu):
+1. Upload `qnxscope-demo.mp4` ke YouTube sebagai video **Publik**; judul:
+   "QNXScope — audit your QNX 8.0 image before it ships"; deskripsi paste
+   dari DEMO_PACKAGE.md (bagian "Teks deskripsi YouTube").
+2. Buka https://qnx.devpost.com → buat project baru; paste nama/tagline/
+   deskripsi/built-with dari SUBMISSION.md.
+3. Kategori: **Developer Tooling & Host Tools**. Link repo:
+   https://github.com/rapumatra-code/qnxscope · link video YouTube dari
+   langkah 1 · field codelab/tutorial:
+   https://github.com/rapumatra-code/qnxscope/blob/main/TUTORIAL.md
+4. Upload 3 screenshot dari folder `screenshots/` di repo.
+5. Submit sebelum 16 Des 2026 02:00 WIB. Tanpa interview/Q&A live.
