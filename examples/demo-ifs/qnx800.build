@@ -1,0 +1,14 @@
+# Demo IFS buildfile with deliberate problems for QNXScope to find
+[virtual=x86_64,bios] .bootstrap = {
+    startup-x86
+    PATH=/proc/boot procnto-smp-instr -v
+}
+[+script] .script = {
+    devc-ser8250 -e -F -b115200 &
+    sh &
+    qconn &
+    /sbin/devb-eide cam quiet &
+    /sbin/devb-eide cam quiet &
+    /usr/sbin/inetd &
+}
+[type=link] /bin/sh=/proc/boot/sh

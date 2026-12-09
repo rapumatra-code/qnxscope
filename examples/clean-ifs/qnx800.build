@@ -1,0 +1,9 @@
+[virtual=aarch64le,raw] .bootstrap = {
+    startup-rpi5
+    PATH=/proc/boot procnto-smp-instr
+}
+[+script] .script = {
+    [pri=24] /sbin/slogger2 &
+    [pri=22] /sbin/devc-ser8250 -e -F -b115200 &
+    [pri=20] /sbin/io-pkt-v6-hc &
+}
