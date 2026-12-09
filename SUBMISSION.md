@@ -42,9 +42,9 @@ AI assistance (Muse) was used to write code/tests and is disclosed here.
 Python, QNX 8.0 IFS buildfile format, QNX Neutrino APIs (analysis targets)
 
 ## Checklist syarat resmi
-- [ ] Repo publik GitHub/GitLab/Bitbucket + LICENSE terlihat — folder siap, tinggal push
-- [ ] Build/run instructions + versi QNX + target + toolchain — ada di README
-- [ ] Video demo <3 menit publik di YouTube — skrip di RAMA_STEPS.md
-- [ ] Kategori: Developer Tooling & Host Tools
-- [ ] URL codelab untuk bonus tutorial — TUTORIAL.md di repo (paste URL file GitHub-nya)
+- [x] Repo publik + LICENSE — https://github.com/rapumatra-code/qnxscope (ter-push & terverifikasi)
+- [x] Build/run instructions + versi QNX + target + toolchain — ada di README repo
+- [x] Video demo 63 detik (<3 menit) dirender Muse: qnxscope-demo.mp4 lokal — Rama upload publik ke YouTube (deskripsi paste di DEMO_PACKAGE.md)
+- [ ] Kategori saat submit: Developer Tooling & Host Tools
+- [ ] URL codelab bonus tutorial saat submit: https://github.com/rapumatra-code/qnxscope/blob/main/TUTORIAL.md
 - [ ] Proyek baru dibuat dalam periode 2 Nov–15 Des 2026 ✔ (dibuat 9 Des 2026)
